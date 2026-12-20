@@ -78,9 +78,12 @@ VSP evaluates **defensibility**, not creativity.
 ## Author
 
 **Nira Bozkurt**  
-Creative Executive · Executive Producer · AI Officer · Creator of the VSP Protocol  
+Creative Lead · Executive Producer · AI Officer · Creator of the VSP Protocol
+
+Nira Bozkurt has 20 years of experience across film, series, XR/VR, audio, and AI-assisted media production. Alongside developing VSP, she serves as AI Officer at Filmakademie Baden-Württemberg, leading GenAI strategy and EU AI Act-aligned governance across an ecosystem of 1,000+ students, staff, and industry professionals. Previously, she served as Creative Lead Germany at Pocket FM (leading eight writers’ teams using LLMs and agentic workflows; #1 and #2 shows in Germany with 34M+ paid plays), worked in a Netflix-commissioned writers’ room at UFA Serial Drama, produced the Venice-premiered VR work *Ballavita* (75th Venice International Film Festival), and closed international distribution partnerships with Sony Interactive Entertainment, Oculus, and HTC Vive.
+
+* **LinkedIn:** [linkedin.com/in/nirabozkurt](https://www.linkedin.com/in/nirabozkurt)
 * **ORCID:** [0009-0002-6800-3227](https://orcid.org/0009-0002-6800-3227)
-* **Specification:** [vsp-protocol.org](https://vsp-protocol.org)
 
 ---
 
