@@ -14,7 +14,7 @@ VSP treats generative media production as a **verifiable supply-chain problem**,
 ## What VSP Solves
 
 Generative AI has entered development, production, post-production, marketing, and distribution.
-What is missing is not better output - but **defensible, auditable process integrity**.
+What is missing is not better output — but **defensible, auditable process integrity**.
 
 VSP enables productions to be defensible:
 
@@ -68,15 +68,19 @@ VSP evaluates **defensibility**, not creativity.
 
 ---
 
-## Canonical Reference
+## Canonical Reference & Citations
 
-The canonical narrative and specification of VSP is published by the framework’s author:
+* **Official Protocol Specification:** [vsp-protocol.org](https://vsp-protocol.org)
+* **Foundational Technical Report (Zenodo):** [https://doi.org/10.5281/zenodo.18075233](https://doi.org/10.5281/zenodo.18075233)
+* **Academic Publication (ACM SIGGRAPH 2026):** Bozkurt, N. (2026). *“From ‘Is It Real?’ to ‘Is It Defensible?’: Governing AI-Assisted Media Production.”* ACM SIGGRAPH 2026. [https://doi.org/10.1145/3799818.3812094](https://doi.org/10.1145/3799818.3812094)
+* **Author Commentary & Essays:** [Substack](https://nirabozkurt.substack.com)
 
-👉 **Substack (Primary Reference)**  
-[https://nirabozkurt.substack.com/p/verifiable-story-production-vsp-the](https://nirabozkurt.substack.com/p/verifiable-story-production-vsp-the)
+## Author
 
-Academic / archival reference (DOI):
-👉 DOI: [https://doi.org/10.5281/zenodo.18075233)
+**Nira Bozkurt**  
+Creative Executive · Executive Producer · AI Officer · Creator of the VSP Protocol  
+* **ORCID:** [0009-0002-6800-3227](https://orcid.org/0009-0002-6800-3227)
+* **Specification:** [vsp-protocol.org](https://vsp-protocol.org)
 
 ---
 
@@ -88,17 +92,9 @@ Academic / archival reference (DOI):
 
 ---
 
-## Author
-
-**Nira Bozkurt**  
-Filmmaker · Author · Producer  
-Developer of the Verifiable Story Production (VSP) framework
-
----
-
 ## License & Use
 
-© 2025 Nira Bozkurt
+© 2025–2026 Nira Bozkurt
 
 This repository is published for **reference, education, and research**.
 
@@ -109,6 +105,6 @@ require **explicit written authorization** by the framework owner.
 This repository does not constitute legal advice.
 
 ## Whitepaper
-The full VSP whitepaper (PDF):
-docs/VSP_Whitepaper_v1.1.pdf
 
+The full VSP whitepaper (PDF):  
+[docs/VSP_Whitepaper_v1.1.pdf](docs/VSP_Whitepaper_v1.1.pdf)
